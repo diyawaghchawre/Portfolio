@@ -29,7 +29,7 @@ function App() {
           <div className="hero-buttons">
             <a href="#projects">View Projects</a>
 
-            <a href="/resume.pdf" target="_blank">
+            <a href={`${import.meta.env.BASE_URL}resume.pdf`} target="_blank">
               View Resume
             </a>
           </div>
@@ -37,7 +37,7 @@ function App() {
 
         <div className="hero-image">
           <img
-            src="/profile.jpeg"
+            src={`${import.meta.env.BASE_URL}profile.jpeg`}
             alt="Diya"
             loading="lazy"
           />
